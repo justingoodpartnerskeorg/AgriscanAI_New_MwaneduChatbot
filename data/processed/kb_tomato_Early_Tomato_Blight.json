@@ -1,0 +1,65 @@
+[
+  {
+    "id": 0,
+    "text": "biological control: trichoderma harzianum (trichotech(r)) soil application bacillus subtilis (serenade(r) aso) foliar sprays neem seed extract (5) for organic production chemical control program: preventive fungicides (1014 day intervals): mancozeb 80 wp (dithane m45(r)) 2.0 kgha chlorothalonil 720gl (daconil(r)) 1.5 lha copper oxychloride 50 wp 3.0 kgha curative fungicides (710 day intervals during outbreaks): azoxystrobin 250gl (amistar(r)) 1.0 lha difenoconazole 250gl (score(r)) 0.5 lha mancozeb metalaxyl combinations antiresistance strategy: frac code rotation mandatory tank mixing with protectant fungicides maximum 3 applications per season per mode of action",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "biological_and_chemical_control"
+  },
+  {
+    "id": 1,
+    "text": "kajiado county recommendations: resistant varieties: kilele f1, jaguar f1, tanya f1 irrigation management: switch to drip irrigation systems spray schedule: begin preventive sprays at transplanting machakos county recommendations: water management: rainwater harvesting for drip irrigation variety selection: droughttolerant with early blight resistance community action: collective spraying cooperatives coastal counties (kilifi, lamu): planting timing: avoid apriljune long rains salt tolerance: varieties with dual tolerance to salinity and disease spray technology: motorized sprayers for largescale farms",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "biological_and_chemical_control"
+  },
+  {
+    "id": 2,
+    "text": "early detection signs (critical for management): first 57 days: small, circular brown spots on lower leaves day 814: development of concentric rings (bullseye pattern) day 1521: rapid defoliation progressing upward from plant base leaf symptoms: circular to angular lesions with distinctive concentric rings yellow chlorotic halos surrounding necrotic centers premature senescence and abscission of lower leaves complete defoliation under high disease pressure stem and collar symptoms: dark, sunken cankers at soil level (collar rot) stem girdling leading to plant wilting and death black lesions on petioles and stems fruit symptoms: dark, leathery, sunken spots at calyx end concentric ring patterns visible on mature fruits secondary rot organisms invading damaged tissues market quality reduction and postharvest losses",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "detailed_symptomatology"
+  },
+  {
+    "id": 3,
+    "text": "environmental conditions favoring outbreaks: temperature: 2429degc (optimal for spore germination and infection) relative humidity: 8090 for infection establishment leaf wetness: 812 hours for successful infection rainfall: intermittent showers followed by sunny periods irrigation: overhead sprinkler systems greatly increase risk",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "environmental_conditions_favouring_outbreak"
+  },
+  {
+    "id": 4,
+    "text": "farmer training components: practical field training: symptom recognition and scouting techniques proper sprayer calibration and maintenance safe handling and application of fungicides record keeping: disease incidence monitoring spray application records yield and quality assessments monitoring and decision support: early warning systems: county meteorological data integration mobile phone alert systems farmer field reporting networks thresholds for action: 5 leaf infection: begin curative sprays 10 defoliation: intensive management required 20 infection: emergency measures implemented research and development priorities: immediate needs: development of cheaper diagnostic tools improved forecasting models for smallholders resistance management strategies longterm goals: breeding for durable resistance biological control optimization precision agriculture applications appendices: appendix a: approved fungicide list for kenya contact kephis for current registered products always verify registration status before use appendix b: county agricultural office contacts kajiado: 020 351 2025 machakos: 020 351 2028 makueni: 020 351 2031 emergency: 0792 000 000 (plant doctor hotline) appendix c: financial support programs crop insurance programs for early blight losses county government input subsidy programs ngo support for smallholder farmers",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "detailed_symptomatology"
+  },
+  {
+    "id": 5,
+    "text": "financial support programs crop insurance programs for early blight losses county government input subsidy programs ngo support for smallholder farmers",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "county_specific_management"
+  },
+  {
+    "id": 6,
+    "text": "cultural control measures: 1. resistant varieties: o high resistance: kilele f1, tanya f1 (kalro recommended) o moderate resistance: rio grande, star 9001 o local adapted: yatta red, kibwezi star 2. sanitation protocols: o deep plowing (30cm) to bury infected debris o removal and burning of crop residues o cleaning of irrigation canals and equipment 3. microclimate management: o optimal spacing: 60cm x 60cm for air circulation o eastwest row orientation for sunlight penetration o pruning to maintain 23 main stems",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "biological_and_chemical_control"
+  },
+  {
+    "id": 7,
+    "text": "tomato early blight, caused by alternaria solani, is a persistent fungal disease particularly prevalent in kenyas semiarid and arid counties. the disease causes annual yield losses of 30 50 in affected regions, with devastating impacts on tomato production in eastern, coastal, and rift valley counties. the disease is especially problematic during the long rains and in irrigation schemes. target counties and risk assessment: highrisk counties (60 incidence): kajiado county: kitengela, kiserian, ngong (periurban irrigation zones) machakos county: masinga, yatta, kangundo (smallholder irrigation areas) makueni county: wote, sultan hamud, kibwezi (riverine irrigation schemes) moderaterisk counties (3060 incidence): taita taveta county: taveta, mwatate (irrigation projects) kilifi county: malindi, magarini (coastal irrigation zones) narok county: narok town, ololulunga (highland marginal areas) lowrisk counties (30 incidence): lamu county (limited tomato production) baringo county (lower disease pressure areas) kitui county (drier eastern regions)",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "environmental_conditions_favouring_outbreak"
+  },
+  {
+    "id": 8,
+    "text": "lowcost solutions: bottle drip irrigation systems homemade neembased fungicides community sprayer sharing programs seed treatment with hot water (50degc for 30 minutes) laborsaving techniques: mulching with available materials (grass, polythene) timely pruning to reduce disease pressure strategic planting dates to avoid peak disease periods economic impact analysis: direct losses: yield reduction: 3050 in untreated fields quality losses: 2040 market value reduction increased production costs: 2540 higher inputs indirect losses: reduced growing seasons due to disease buildup limited market access due to quality issues increased labor costs for disease management",
+    "crop": "tomato",
+    "disease": "Early Tomato Blight",
+    "doc_type": "biological_and_chemical_control"
+  }
+]

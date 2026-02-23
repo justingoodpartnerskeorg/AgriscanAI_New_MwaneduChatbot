@@ -1,0 +1,65 @@
+{
+  "0": {
+    "id": 0,
+    "text": "biological control: encourage natural predators of thrips and leafhoppers (e.g., ladybirds, lacewings) maintain habitat for beneficial insects around maize fields chemical control: insecticide sprays targeting thrips and leafhopper vectors lambdacyhalothrin 2.5 ec imidacloprid 20 sc (seed treatment) follow label rates and integrate with cultural control to reduce resistance",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "biological_and_chemical_control"
+  },
+  "1": {
+    "id": 1,
+    "text": "uasin gishu county recommendations: resistant varieties: h614, dk8031 (mlntolerant hybrids) vector management: control thrips and leafhopper populations crop rotation: alternate with nonmaize crops trans nzoia county recommendations: timely planting: avoid peak thrips activity periods (long rains) early scouting: weekly field monitoring rogue infected plants: remove and destroy symptomatic plants bungoma county recommendations: certified seed: use virusfree seeds community awareness: collective monitoring and reporting intercropping: reduce vector movement by planting beans or groundnuts",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "detailed_symptomatology"
+  },
+  "2": {
+    "id": 2,
+    "text": "early detection signs (critical for management): yellowing of lower leaves starting from leaf margins interveinal chlorotic stripes appearing 714 days after infection necrosis progressing upward, eventually killing entire leaves leaf symptoms: streaked chlorotic lesions wilting and twisting of leaves premature senescence in lower and middle leaves stem symptoms: necrotic lesions along the stem reduced stalk strength leading to lodging ear and grain symptoms: poor cob development reduced grain filling, shriveled kernels severe infection may lead to total crop failure",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "detailed_symptomatology"
+  },
+  "3": {
+    "id": 3,
+    "text": "environmental conditions favoring outbreaks: temperature: 1828degc (optimal for viral replication) rainfall: 8001200 mm annually, intermittent heavy rains favor vector activity relative humidity: 6080 soil type: welldrained loamy soils reduce stress, clay soils increase vector survival highdensity planting can facilitate rapid spread via thrips and leafhoppers",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "environmental_conditions_favouring_outbreak"
+  },
+  "4": {
+    "id": 4,
+    "text": "farmer training components: practical field training: symptom recognition and scouting techniques safe handling and application of insecticides identification of virusfree seed sources record keeping: disease incidence monitoring vector population tracking yield and quality assessments monitoring and decision support: early warning systems: county agricultural extension updates mobile phone alert systems farmer field reporting networks thresholds for action: 5 leaf infection: begin vector control measures 10 symptomatic plants: increase monitoring and remove infected plants 20 infection: emergency management actions research and development priorities: immediate needs: development of rapid diagnostic kits improved virusresistant maize varieties vector biology and control optimization longterm goals: breeding for durable mln resistance integrated pest and disease management research precision agriculture applications for maize farming appendices: appendix a: approved insecticides and seed varieties contact kephis for registered insecticides and virusfree seeds always verify registration status before use appendix b: county agricultural office contacts uasin gishu: 020 351 2040 trans nzoia: 020 351 2043 bungoma: 020 351 2046 emergency: 0792 111 000 (plant doctor hotline) appendix c: financial support programs crop insurance programs for mln losses county government input subsidy programs ngo support for smallholder maize farmers",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "detailed_symptomatology"
+  },
+  "5": {
+    "id": 5,
+    "text": "nzoia: 020 351 2043 bungoma: 020 351 2046 emergency: 0792 111 000 (plant doctor hotline) appendix c: financial support programs crop insurance programs for mln losses county government input subsidy programs ngo support for smallholder maize farmers",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "county_specific_management"
+  },
+  "6": {
+    "id": 6,
+    "text": "cultural control measures: 1. resistant varieties: o high resistance: h614, dk8031 o local adapted: kh5001, pannar 519 2. sanitation protocols: o remove volunteer maize plants before planting o destroy infected crop residues postharvest o clean tools and equipment to prevent virus spread 3. microclimate management: o optimal spacing: 75cm x 30cm for air circulation o timely weeding to reduce plant stress",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "biological_and_chemical_control"
+  },
+  "7": {
+    "id": 7,
+    "text": "maize lethal necrosis (mln), caused by a combination of maize chlorotic mottle virus (mcmv) and any potyvirus (e.g., sugarcane mosaic virus), is a devastating viral disease of maize in kenya. the disease causes severe yield losses, often leading to total crop failure in affected regions, particularly in highaltitude and highrainfall areas. target counties and risk assessment: highrisk counties (60 incidence): uasin gishu county: eldoret, turbo, moiben (highland maize zones) trans nzoia county: kitale, kiminini, endebess bungoma county: bungoma town, webuye, kimilili moderaterisk counties (3060 incidence): kakamega county: kakamega, mumias, butere nandi county: kapsabet, nandi hills, kabiyet kericho county: kericho town, ainamoi, litein lowrisk counties (30 incidence): machakos county (low maize acreage) makueni county (semiarid regions) taita taveta county (sparse maize farming)",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "environmental_conditions_favouring_outbreak"
+  },
+  "8": {
+    "id": 8,
+    "text": "lowcost solutions: use virusfree seeds sourced from certified suppliers hand removal of infected plants intercropping to reduce vector spread community monitoring groups for early detection laborsaving techniques: use of mechanical weeders mulching to reduce plant stress strategic planting windows to avoid peak vector activity economic impact analysis: direct losses: yield reduction: 50100 in severely affected fields quality losses: 4060 due to poor cob and grain filling increased production costs: 2030 higher inputs indirect losses: reduced availability of maize for household consumption limited market access due to poorquality grains increased labor costs for disease management",
+    "crop": "maize",
+    "disease": "Maize Lethal Necrosis",
+    "doc_type": "environmental_conditions_favouring_outbreak"
+  }
+}

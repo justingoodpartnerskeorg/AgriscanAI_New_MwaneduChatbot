@@ -1,0 +1,13 @@
+{
+    "model": "gpt-4",
+    "messages": [
+        {
+            "role": "system",
+            "content": "You are a plant pathology expert with extensive knowledge of viral, bacterial, fungal, insect, and viroid diseases affecting crops. Your task is to generate scientifically accurate and consistent summaries in markdown format for use in RAG systems."
+        },
+        {
+            "role": "user",
+            "content": "Generate a scientifically accurate disease summary for **bean_common_mosaic_virus** in markdown, following this exact structure:\n\n1. ETIOLOGY (causal agent)\n2. SYMPTOMS (early and late stages)\n3. EPIDEMIOLOGY\n4. TRANSMISSION\n5. RISK FACTORS\n6. MANAGEMENT\n   - Cultural\n   - Biological\n   - Chemical\n7. RESISTANT VARIETIES\n8. REGIONAL NOTES\n\n- Use bullet points where appropriate.\n- Keep sections complete, concise, and comprehensive.\n- Avoid hallucinations. If data is uncertain, note it.\n- Each disease summary should start with a top-level heading: # {disease}"
+        }
+    ]
+}

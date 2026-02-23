@@ -1,0 +1,65 @@
+[
+  {
+    "id": 0,
+    "text": "biological control: trichoderma harzianum soil application bacillus subtilis foliar sprays neem seed extract (5) for organic production chemical control: preventive fungicides (1014 day intervals): mancozeb 80 wp (dithane m45(r)) 2.0 kgha chlorothalonil 720gl (daconil(r)) 1.5 lha copper oxychloride 50 wp 3.0 kgha curative fungicides (710 day intervals during outbreaks): azoxystrobin 250gl (amistar(r)) 1.0 lha difenoconazole 250gl (score(r)) 0.5 lha mancozeb metalaxyl combinations antiresistance strategy: frac code rotation mandatory tank mixing with protectant fungicides maximum 3 applications per season per mode of action",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 1,
+    "text": "nyandarua county recommendations: planting window: avoid februarymarch long rains resistant varieties: mount kenya plus, tima f1, cal j fungicide program: start preventive sprays before rains kirinyaga county recommendations: irrigation management: drip irrigation only, avoid overhead sprinklers spray timing: evening applications to extend protection varieties: mwea green, wanguru f1 (locally adapted) meru county recommendations: planting timing: early planting to avoid peak humidity periods community action: coordinate spraying schedules among neighboring farms sanitation: remove and destroy infected crop residues",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 2,
+    "text": "early detection signs (critical for management): 2448 hours: small, watersoaked spots on leaf margins day 34: lesions expand rapidly, greasylooking appearance day 57: white cottony growth (sporangia) on the underside of leaves leaf symptoms: irregular olivegreen to brown lesions with yellow halos rapid necrosis extending from leaf tips toward petioles complete defoliation within 710 days under optimal conditions stem and petiole symptoms: dark brown to black elongated cankers stem girdling leading to wilting above infection points rapid tissue collapse in young succulent growth tuber symptoms: firm, brown, greasylooking spots on green potatoes rapid softening and secondary bacterial rot market rejection due to ugly appearance and quick decay",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 3,
+    "text": "environmental conditions favoring outbreaks: temperature: 1522degc (optimal for spore germination) relative humidity: 90 for more than 8 hours leaf wetness: 1012 hours of continuous moisture rainfall: intermittent showers with periods of high humidity irrigation: overhead sprinkler systems greatly increase risk highaltitude regions provide ideal conditions for infection",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 4,
+    "text": "farmer training components: practical field training: symptom recognition and scouting techniques proper sprayer calibration and maintenance safe handling and application of fungicides record keeping: disease incidence monitoring spray application records yield and quality assessments monitoring and decision support: early warning systems: county meteorological data integration mobile phone alert systems farmer field reporting networks thresholds for action: 5 leaf infection: begin curative sprays 10 defoliation: intensive management required 20 infection: emergency measures implemented research and development priorities: immediate needs: development of cheaper diagnostic tools improved forecasting models resistance management strategies longterm goals: breeding for durable resistance biological control optimization precision agriculture applications appendices: appendix a: approved fungicide list for kenya contact kephis for current registered products always verify registration status before use appendix b: county agricultural office contacts nyandarua: 020 351 2012 kirinyaga: 020 351 2015 meru: 020 351 2018 emergency: 0792 000 000 (plant doctor hotline) appendix c: financial support programs crop insurance programs for potato blight losses county government input subsidy programs ngo support for smallholder farmers",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 5,
+    "text": "programs crop insurance programs for potato blight losses county government input subsidy programs ngo support for smallholder farmers",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 6,
+    "text": "cultural control measures: 1. resistant varieties: o high resistance: mount kenya plus, tima f1 o moderate resistance: cal j, shangi o local adapted: tigoni red, meru cream 2. sanitation protocols: o remove and destroy infected plants promptly o deep plowing (30cm) to bury crop residues o clean irrigation canals and equipment 3. microclimate management: o optimal spacing: 60cm x 60cm for airflow o row orientation: eastwest for sunlight penetration o prune to maintain 23 main stems",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 7,
+    "text": "potato late blight, caused by phytophthora infestans, is one of the most devastating fungallike diseases affecting potato production in kenya. it thrives in cool, humid, and highaltitude regions, causing severe yield losses, often up to 80 in untreated fields. target counties and risk assessment: highrisk counties (60 incidence): nyandarua county: ol kalou, ndaragwa, kinangop (highaltitude zones) kirinyaga county: mwea, wanguru, sagana (irrigated areas near mount kenya) meru county: timau, nkubu, mitunguu (cool highland zones) moderaterisk counties (3060 incidence): nyeri county: kiganjo, mathira, othaya embu county: manyatta, runyenjes trans nzoia county: kitale, endebess bungoma county: mt. elgon foothills lowrisk counties (30 incidence): muranga county (lower altitude areas) kiambu county (warmer regions) machakos county (drier eastern regions)",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  },
+  {
+    "id": 8,
+    "text": "lowcost solutions: bottle drip irrigation systems homemade neembased fungicides community sprayer sharing programs seed treatment with hot water (50degc for 30 minutes) laborsaving techniques: mulching with available materials (grass, polythene) timely pruning to reduce disease pressure strategic planting dates to avoid peak disease periods economic impact analysis: direct losses: yield reduction: 5080 in untreated fields quality losses: 3050 market value reduction increased production costs: 2540 higher inputs indirect losses: reduced growing seasons due to disease buildup limited market access due to quality issues increased labor costs for disease management",
+    "crop": "potato",
+    "disease": "Potato Late Blight",
+    "doc_type": "Potato Late Blight"
+  }
+]
